@@ -1,0 +1,6 @@
+pandas>=3.0
+numpy>=2.0
+matplotlib>=3.9
+statsmodels>=0.14
+kagglehub
+jupyter
